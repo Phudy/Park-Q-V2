@@ -1,0 +1,8 @@
+{
+  "name": "Park-Q: Intelligent Parking Assistant",
+  "description": "A premium digital car ID platform for smarter parking, privacy-first communication, and vehicle management.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
